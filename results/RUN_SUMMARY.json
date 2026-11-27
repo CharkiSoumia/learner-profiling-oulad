@@ -1,0 +1,27 @@
+{
+  "synthetic": false,
+  "fast": false,
+  "python": "3.14.6",
+  "platform": "Windows-11-10.0.22631-SP0",
+  "n_enrolments": 32593,
+  "n_rows": 665356,
+  "seed": 0,
+  "sanity": {
+    "risk_set_clean": true,
+    "causality_max_abs_diff": 0.0,
+    "causality_ok": true,
+    "negative_control_auc": 0.5062410087467799,
+    "negative_control_ok": true,
+    "train_students_removed_for_overlap": 34553
+  },
+  "selected_profile_model": {
+    "algo": "kmeans",
+    "k": 3
+  },
+  "train_students_removed_for_overlap": 34553,
+  "xgb_params": {
+    "max_depth": 3,
+    "n_estimators": 150
+  },
+  "runtime_min": 42.6
+}

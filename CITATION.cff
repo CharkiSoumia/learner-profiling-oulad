@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this repository."
+title: "Code for: AI-Based Learner Modeling for Adaptive Learning in Higher Education: A Framework for Dynamic Student Profiling"
+authors:
+  - family-names: "CHARKI"
+    given-names: "Soumia"
+license: MIT
+repository-code: "[repository URL]"
+doi: "[archive DOI]"

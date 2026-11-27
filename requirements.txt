@@ -1,0 +1,8 @@
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+scikit-learn>=1.3
+xgboost>=2.0
+matplotlib>=3.8
+# optional: only needed if you want hmmlearn instead of the built-in NumPy hidden Markov model
+# hmmlearn
