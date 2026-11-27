@@ -5,5 +5,5 @@ authors:
   - family-names: "CHARKI"
     given-names: "Soumia"
 license: MIT
-repository-code: "[repository URL]"
-doi: "[archive DOI]"
+repository-code: "https://github.com/CharkiSoumia/learner-profiling-oulad"
+doi: "10.5281/zenodo.24573587"
