@@ -3,7 +3,7 @@
 Code that reproduces every table and figure of the article
 
 > *AI-Based Learner Modeling for Adaptive Learning in Higher Education: A Framework for Dynamic Student Profiling*
-> (Soumia CHARKI, 2026).  Article DOI: [article DOI]  ·  Archive DOI of this code: [archive DOI]
+> (Soumia CHARKI, 2026).  Article DOI: [article DOI]  ·  Archive DOI of this code: 10.5281/zenodo.24573587
 
 The code builds a dynamic, cohort-relative learner profile from 15 causal weekly indicators of the Open University
 Learning Analytics Dataset (OULAD) and runs the eight experiments (E1 to E8) described in the article.
