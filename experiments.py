@@ -323,7 +323,7 @@ def e2_shift(L, cfg, sel):
     labs = list(d[d.norm == "rank"].fold)
     for a_ in ax:
         a_.set_xticks(np.arange(len(labs))); a_.set_xticklabels([l.replace("temporal 2013->2014", "temporal").replace("LOMO ", "") for l in labs], rotation=45, ha="right")
-    ax[0].set_ylabel("ARI (transferred vs refit)"); ax[1].set_ylabel("Need-association retention (V test / V train)")
+    ax[0].set_ylabel("ARI (transferred vs refit)"); ax[1].set_ylabel("V retention (test / train)")
     ax[1].axhline(1, color=C["grey"], lw=0.8, ls=":")
     ax[0].legend(fontsize=7)
     savefig(cfg, fig, "F9_shift_validity")
