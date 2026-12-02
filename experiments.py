@@ -236,7 +236,8 @@ def e1_construction(L, cfg):
     ax[0].set_ylabel("Silhouette"); ax[1].set_ylabel("Bootstrap stability (ARI)")
     for a in ax:
         a.set_xlabel("Number of profiles k")
-    ax[1].legend(ncol=2, fontsize=7)
+    h, l = ax[0].get_legend_handles_labels()
+    fig.legend(h, l, loc="upper center", ncol=4, fontsize=7, frameon=False, bbox_to_anchor=(0.5, 1.07))
     savefig(cfg, fig, "F4_k_selection")
     log("  selected:", sel)
     return sel, T
